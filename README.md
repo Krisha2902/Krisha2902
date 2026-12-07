@@ -48,6 +48,14 @@ Developed an AI-powered resume screening application to evaluate candidates agai
 - Implemented keyword matching and candidate comparison.
 - Added AI-generated interview questions and structured candidate insights.
 
+### Multi-Vendor Marketplace – E-Commerce Platform
+
+Collaborated on developing a multi-vendor marketplace connecting customers, vendors and administrators.
+- Implemented role-based functionality for Admin, Vendor and Customer users.
+- Contributed to product and category management features.
+- Worked on frontend and backend integration.
+- Used Git and GitHub for collaborative development, branch management and pull requests.
+
 ### Flexora – Fashion E-Commerce Application
 Developed a fashion e-commerce web application with product browsing and category-based navigation.
 - Built a responsive interface using React.js, Next.js and Tailwind CSS.
